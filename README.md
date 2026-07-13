@@ -64,3 +64,9 @@
 ### 🤡 Funny code you will learn
 
 ![Every Day CMD](https://pyocean.com/every_day_cmd/png) 
+
+### Funny Game You Can Play
+
+![Night City https://s045pd.github.io/cyberpunk/](https://s045pd.github.io/cyberpunk/)
+
+![PlannetWalk https://s045pd.github.io/PlannetWalk/](https://s045pd.github.io/PlannetWalk/)
