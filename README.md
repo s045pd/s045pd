@@ -70,3 +70,7 @@
 ![Night City https://s045pd.github.io/cyberpunk/](https://s045pd.github.io/cyberpunk/)
 
 ![PlannetWalk https://s045pd.github.io/PlannetWalk/](https://s045pd.github.io/PlannetWalk/)
+
+### ☕ Sponsors
+
+[Buy Me a Coffee](https://buymeacoffee.com/s045pd)
